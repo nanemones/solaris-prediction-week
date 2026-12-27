@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+*-env
+.predicted-*-env
+state.json
+*.state.json
+*.log
+.DS_Store
+output/
+.pytest_cache/
